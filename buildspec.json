@@ -33,13 +33,13 @@
     },
     "platformConfig": {
         "macos": {
-            "bundleId": "com.example.plugintemplate-for-obs"
+            "bundleId": "fr.bwadaal.obs-summary-plugin"
         }
     },
-    "name": "plugintemplate-for-obs",
-    "displayName": "Plugin Template for OBS",
+    "name": "obs-summary-plugin",
+    "displayName": "Summary Plugin for OBS",
     "version": "1.0.0",
-    "author": "Your Name Here",
+    "author": "Bwadaal",
     "website": "https://example.com",
     "email": "me@example.com"
 }
